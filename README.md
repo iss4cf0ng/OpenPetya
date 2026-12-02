@@ -271,6 +271,8 @@ The author is **NOT** responsible for any misuse of this software.
 
 # Demonstration
 
+Video: [OpenPetya: Petya Ransomware Proof-of-Concept (MBR / UEFI Bootkit)](https://www.youtube.com/watch?v=vZAHXXqwpD0)
+
 ## Screenshots
 
 ### Windows 7

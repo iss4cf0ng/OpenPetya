@@ -4,8 +4,11 @@
 #define UTILS_H
 
 #include <windows.h>
+#include <cstddef>
+#include <cstdint>
 #include <fstream>
 #include <string>
+#include <vector>
 
 #include "config.h"
 
